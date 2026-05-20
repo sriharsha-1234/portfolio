@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drug Recommendation Project</title>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            font-family: "Nunito", sans-serif;
+        }
+
+        body {
+            background: #151f28;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .book {
+            position: relative;
+            width: 900px;
+            height: 600px;
+            display: flex;
+            background: linear-gradient(90deg, #fff, #ddd);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        }
+
+        .left-page,
+        .right-page {
+            width: 50%;
+            padding: 35px;
+        }
+
+        .left-page {
+            border-right: 3px solid #00abf0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .left-page h1 {
+            color: #00abf0;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .left-page h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .left-page p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #555;
+            text-align: justify;
+        }
+
+        .tech-box {
+            margin-top: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tech-box span {
+            background: #00abf0;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+
+        .right-page {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .project-image {
+            width: 100%;
+            height: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 3px solid #00abf0;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .features {
+            margin-top: 25px;
+            width: 100%;
+        }
+
+        .features h2 {
+            color: #00abf0;
+            margin-bottom: 15px;
+        }
+
+        .features ul {
+            padding-left: 20px;
+        }
+
+        .features ul li {
+            margin-bottom: 10px;
+            color: #444;
+            font-size: 16px;
+        }
+
+        .back-btn {
+            margin-top: 25px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 180px;
+            height: 45px;
+            background: #00abf0;
+            color: white;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: 0.4s;
+        }
+
+        .back-btn:hover {
+            background: transparent;
+            border: 2px solid #00abf0;
+            color: #00abf0;
+        }
+
+        @media(max-width: 900px) {
+            .book {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .left-page,
+            .right-page {
+                width: 100%;
+            }
+
+            .left-page {
+                border-right: none;
+                border-bottom: 3px solid #00abf0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="book">
+
+        <div class="left-page">
+
+            <h1>Drug Recommendation System</h1>
+
+            <h3>Machine Learning Project</h3>
+
+            <p>
+                Developed a machine learning-based Drug Recommendation System
+                using patient review datasets and sentiment analysis techniques.
+                The system analyzes patient reviews, predicts sentiments, and
+                recommends suitable drugs based on effectiveness and user feedback.
+            </p>
+
+            <div class="tech-box">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Machine Learning</span>
+                <span>NLP</span>
+                <span>Sentiment Analysis</span>
+                <span>Scikit-Learn</span>
+            </div>
+
+            <a href="index.html" class="back-btn">
+                <i class='bx bx-arrow-back'></i>&nbsp; Back Portfolio
+            </a>
+
+        </div>
+
+        <div class="right-page">
+
+            <div class="project-image">
+                <img src="https://jpinfotech.org/wp-content/uploads/2021/11/JPPY2117-Drug-Recommendation-System-based-on-Sentiment-600x275.jpg" alt="Drug Recommendation System">
+            </div>
+
+            <div class="features">
+                <h2>Project Features</h2>
+
+                <ul>
+                    <li>Patient review sentiment analysis</li>
+                    <li>Drug recommendation prediction</li>
+                    <li>Duplicate data removal</li>
+                    <li>Dataset preprocessing and cleaning</li>
+                    <li>Machine learning model training</li>
+                    <li>Interactive data visualization</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
